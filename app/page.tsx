@@ -1,8 +1,8 @@
 import ScrollEffects from "./scroll-effects";
 import { blogPosts } from "./blog/posts";
 
-const phoneDisplay = "(689) 589-2424";
-const phoneHref = "tel:+16895892424";
+const phoneDisplay = "(689) 588-2424";
+const phoneHref = "tel:+16895882424";
 const email = "promillerappliancerepair@gmail.com";
 const bookingHref = "https://online-booking.workiz.com/?ac=e2e3c5fe2b065e72e581cd8467c7836c116c0ebe2f5e1c80f3e8786adb3397be";
 
@@ -118,7 +118,7 @@ export default function Home() {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     name: "pro miller appliance repair",
-    telephone: "+1-689-589-2424",
+    telephone: "+1-689-588-2424",
     email,
     url: "https://commercial.pro-miller.com",
     areaServed: ["Orlando", "Kissimmee", "Davenport", "Central Florida"],

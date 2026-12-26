@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://commercial.pro-miller.com"),
   title: "Commercial Appliance Repair Orlando | pro miller appliance repair",
   description:
-    "Commercial appliance repair in Orlando, Kissimmee, Davenport, and Central Florida. Refrigeration, restaurant equipment, ice machines, ovens, fryers, dishwashers, and laundry. Call (689) 589-2424.",
+    "Commercial appliance repair in Orlando, Kissimmee, Davenport, and Central Florida. Refrigeration, restaurant equipment, ice machines, ovens, fryers, dishwashers, and laundry. Call (689) 588-2424.",
   keywords: [
     "commercial appliance repair Orlando",
     "commercial refrigerator repair Orlando",

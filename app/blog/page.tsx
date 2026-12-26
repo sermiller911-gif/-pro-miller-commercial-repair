@@ -13,8 +13,8 @@ export const metadata: Metadata = {
   },
 };
 
-const phoneDisplay = "(689) 589-2424";
-const phoneHref = "tel:+16895892424";
+const phoneDisplay = "(689) 588-2424";
+const phoneHref = "tel:+16895882424";
 
 export default function BlogPage() {
   const collectionSchema = {
